@@ -60,6 +60,7 @@ html
     display: inline-block;
     width: 6rem;
     height: 3.4rem;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .switch input
