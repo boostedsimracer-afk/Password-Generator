@@ -1,0 +1,248 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body 
+{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Pliant" , sans-serif;
+    background-image: url(Images/abstract.jpg);
+    background-position: center;
+}
+
+html
+{
+    font-size: 62.5%;
+}
+
+.Main-container
+{
+    max-width: 1200px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+}
+
+.Mainbox 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;  
+    width: 100%;
+    max-width: 60rem;
+    gap: 2rem;
+    background-color: rgb(193, 193, 193);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 10px 10px 5px -5px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 10px 10px 5px -5px rgba(0,0,0,0.75);
+    -moz-box-shadow: 10px 10px 5px -5px rgba(0,0,0,0.75);
+
+    animation: fadein 1s ease-in-out;
+}
+
+.switch 
+{
+    position: relative; 
+    display: inline-block;
+    width: 6rem;
+    height: 3.4rem;
+}
+
+.switch input
+{
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider
+{
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgb(255, 255, 255);
+    transition: 0.4s;
+}
+
+.slider::before
+{
+    position: absolute;
+    content: "";
+    height: 2.6rem;
+    width: 2.6rem;
+    left: 0.4rem;
+    bottom: 0.4rem;
+    background-color: rgb(193, 193, 193);
+    transition: 0.4s;
+}
+
+input:checked + .slider
+{
+    background-color: #00030599;
+}
+
+input:focus + .slider
+{
+    box-shadow: 0 0 5px #00030599;
+}
+
+input:checked + .slider:before 
+{
+    transform: translateX(2.6rem);
+}
+
+.slider
+{
+    border-radius: 34px;
+}
+
+.slider::before
+{
+    border-radius: 50%;
+}
+
+.Title
+{
+    font-size: 2rem;
+}
+
+.Options
+{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    font-size: 2rem;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.Options H3
+{
+    width: 25rem;
+}
+
+#Length
+{
+    border-radius: 5px;
+    border-width:2px;
+    font-family: "Pliant" , sans-serif;
+    font-size: 2rem;
+    width: 6rem;
+    height: 3rem;
+}
+
+.Generate
+{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding-bottom: 1rem;
+}
+
+.Generate H4 
+{
+    font-family: "Pliant" , sans-serif;
+    width: fit-content; 
+    height: auto;
+    font-size: 1.8rem;
+    margin-top: 1rem;
+    background-color: rgba(0, 0, 0, 0.351);
+    padding: 1rem 2rem; 
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color ease-in 0.15s, color ease-in 0.15s, transform 0.1s ease-in-out;
+}
+
+.Generate H4:hover
+{
+    background-color: black;
+    color: white;
+    transform: scale(1.1);
+}
+
+.Generate H4:active
+{
+    transform: scale(1);
+}
+
+.Textbox
+{
+    background-color: white;
+    color: black;
+    text-align: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    border-radius: 10px;
+    padding: 5px;
+    width: 100%;
+    max-width: 70%;
+    height: auto;
+    min-height: 5rem;
+}
+
+.Title, .Options, .Generate, .Textbox
+{
+    animation: fadein 0.8s ease-in-out forwards;
+}
+
+@media (max-width: 700px)
+{
+    html
+    {
+        font-size: 55%;
+    }
+}
+
+@media (max-width: 500px)
+{
+    html
+    {
+        font-size: 45%;
+    }
+}
+
+@media (max-width: 400px)
+{
+    .Options
+    {
+        flex-direction: column;
+    }
+
+    .Options H3
+    {
+        width: auto;
+        text-align: center;
+    }
+
+    .Title
+    {
+        font-size: 1.5rem;
+    }
+}
+
+@keyframes fadein
+{
+    0%
+    {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100%
+    {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}

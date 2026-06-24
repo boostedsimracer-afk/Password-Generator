@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Pliant:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Password Generator</title>
+</head>
+<body>
+    <div class="Main-container">
+        <div class="Mainbox">
+            <div class="Title">
+                <H1> Password Generator </H1>
+            </div>
+            <div class="Options">
+                <H3> Length of Password </H3>
+                <input type = "number" min = "0" max = "12" id = "Length">
+            </div>
+            <div class="Options">
+                <H3> Include Lowercase </H3>
+
+                <label class = "switch">
+                    <input type = "checkbox" id = "Lowercase">
+                    <span class = "slider"></span>
+                </label>
+            </div>
+            <div class="Options">
+                <H3> Include Uppercase </H3>
+
+                <label class = "switch">
+                    <input type = "checkbox" id = "Uppercase">
+                    <span class = "slider"></span>
+                </label>
+            </div>
+            <div class="Options">
+                <H3> Include Numbers </H3>
+
+                <label class = "switch">
+                    <input type = "checkbox" id = "Numbers">
+                    <span class = "slider"></span>
+                </label>
+            </div>
+            <div class="Options">
+                <H3> Include Symbols </H3>
+
+                <label class = "switch">
+                    <input type = "checkbox" id = "Symbols">
+                    <span class = "slider"></span>
+                </label>
+            </div>
+
+            <div class="Generate" id = "Generate">
+                <H4 onclick = "GeneratePassword()"> Generate Password </H4>
+            </div>
+
+            <div class="Textbox" id = "Textbox">
+            </div>
+        </div>
+    </div>
+<script src = "index.js"></script>
+</body>
+</html>
