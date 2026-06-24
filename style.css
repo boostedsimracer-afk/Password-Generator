@@ -5,6 +5,22 @@
     box-sizing: border-box;
 }
 
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+:focus,
+:focus-visible {
+    outline: none;
+}
+
+input:active,
+label:active,
+.switch:active {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
 body 
 {
     height: 100vh;
@@ -245,21 +261,4 @@ input:checked + .slider:before
         opacity: 1;
         transform: translateY(0px);
     }
-}
-
-
-* {
-    -webkit-tap-highlight-color: transparent;
-}
-
-:focus,
-:focus-visible {
-    outline: none;
-}
-
-input:active,
-label:active,
-.switch:active {
-    -webkit-tap-highlight-color: transparent;
-    outline: none;
 }
