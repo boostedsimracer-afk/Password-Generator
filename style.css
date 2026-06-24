@@ -3,12 +3,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    -webkit-tap-highlight-color: transparent;
-}
-
-:focus-visible
-{
-    outline: none;
 }
 
 body 
@@ -60,7 +54,6 @@ html
     display: inline-block;
     width: 6rem;
     height: 3.4rem;
-    -webkit-tap-highlight-color: transparent;
 }
 
 .switch input
@@ -252,4 +245,21 @@ input:checked + .slider:before
         opacity: 1;
         transform: translateY(0px);
     }
+}
+
+
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+:focus,
+:focus-visible {
+    outline: none;
+}
+
+input:active,
+label:active,
+.switch:active {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
 }
